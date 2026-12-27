@@ -57,7 +57,8 @@
 
     const currencyFormatter = new Intl.NumberFormat('es-ES', {
         style: 'currency',
-        currency: 'EUR',
+        currency: 'USD',
+        currencyDisplay: 'narrowSymbol',
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
         useGrouping: 'always',
@@ -65,7 +66,8 @@
 
     const axisCurrencyFormatter = new Intl.NumberFormat('es-ES', {
         style: 'currency',
-        currency: 'EUR',
+        currency: 'USD',
+        currencyDisplay: 'narrowSymbol',
         maximumFractionDigits: 0,
         useGrouping: 'always',
     });
@@ -1079,7 +1081,7 @@
             return;
         }
         const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
-        const header = ['Fecha', 'Cuenta', 'Empresa', 'Tipo', 'Monto_EUR', 'Nota'].join(',');
+        const header = ['Fecha', 'Cuenta', 'Empresa', 'Tipo', 'Monto_USD', 'Nota'].join(',');
         const lines = list.map((t) => {
             const acc = accounts.find((a) => a.id === t.accountId);
             const signed = t.type === 'Retiro' ? Number(t.amount) : -Number(t.amount);

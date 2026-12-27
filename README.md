@@ -1,6 +1,6 @@
 # Trading Tracker
 
-Aplicación web para la gestión financiera y seguimiento de portafolios de **Prop Firms** (cuentas de evaluación y cuentas fondeadas/Live). Permite controlar costes de challenges, retiros (payouts), curva de capital, ROI y rentabilidad por empresa directamente desde el navegador.
+Aplicación web para la gestión financiera y seguimiento de portafolios de **Prop Firms** (cuentas de evaluación y cuentas fondeadas/Live) en dólares estadounidenses (**USD / $**). Permite controlar costes de challenges, retiros (payouts), curva de capital, ROI y rentabilidad por empresa directamente desde el navegador.
 
 ## Funcionalidades principales
 
